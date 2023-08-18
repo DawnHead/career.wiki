@@ -19,12 +19,25 @@
 - 카스정보통신
 - 파나소닉 서비스센터
 
-### 언어 및 기타
+### 교육 이수 이력
+
+- HTML, CSS
+- JavaScript
+- Flask, Django
+- MongoDB
+- MySQl
+
+### 언어 및 기술스택
 
 - Python
+- JavaScript
+- HTML, CSS, Flask, Django
+- MongoDB, MySQL
+
 
 ### 기타추가정보
 
 - 대학 캡스톤 미니게임 개발
 - GitHub 프로필 https://github.com/DawnHead
+
  
